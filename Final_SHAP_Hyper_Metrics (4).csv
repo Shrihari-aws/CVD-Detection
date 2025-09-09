@@ -1,0 +1,11 @@
+ML Model,Train Accuracy (%),Test Accuracy (%),Training Time,Testing Time,Precision,Recall,F1 Score,Sensitivity,Specificity,Negative Predictive Value (NPV),False Positive Rate (FPR),False Negative Rate (FNR)
+Random Forest,86.14%,73.11%,6.74 secs,1.14 secs,75.12,69.05,71.96,69.05,77.16,71.4,22.84,30.95
+AdaBoost,72.92%,73.14%,4.98 secs,0.50 secs,76.94,66.02,71.07,66.02,80.24,70.28,19.76,33.98
+Gradient Boosting,74.70%,73.60%,9.89 secs,0.14 secs,76.03,68.9,72.29,68.9,78.3,71.59,21.7,31.1
+Bagging,99.10%,72.65%,12.73 secs,1.57 secs,74.43,68.95,71.59,68.95,76.34,71.11,23.66,31.05
+Stacking,72.51%,72.86%,1.00 secs,0.11 secs,75.47,67.71,71.38,67.71,78.01,70.75,21.99,32.29
+Voting Classifier,73.47%,73.46%,0.77 secs,0.19 secs,76.4,67.85,71.88,67.85,79.07,71.12,20.93,32.15
+CatBoost,74.59%,73.61%,2.03 secs,0.03 secs,75.45,69.95,72.6,69.95,77.27,72.03,22.73,30.05
+XGBoost,74.54%,73.76%,0.20 secs,0.04 secs,75.88,69.64,72.62,69.64,77.88,71.98,22.12,30.36
+LogiBoost,70.17%,70.04%,19.67 secs,4.25 secs,70.28,69.4,69.84,69.4,70.69,69.81,29.31,30.6
+Extra Trees,83.77%,72.42%,1.44 secs,0.61 secs,74.13,68.83,71.38,68.83,76.01,70.94,23.99,31.17
